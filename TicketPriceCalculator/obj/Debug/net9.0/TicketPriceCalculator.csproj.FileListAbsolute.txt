@@ -1,0 +1,15 @@
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TicketPriceCalculator/bin/Debug/net9.0/TicketPriceCalculator
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TicketPriceCalculator/bin/Debug/net9.0/TicketPriceCalculator.deps.json
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TicketPriceCalculator/bin/Debug/net9.0/TicketPriceCalculator.runtimeconfig.json
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TicketPriceCalculator/bin/Debug/net9.0/TicketPriceCalculator.dll
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TicketPriceCalculator/bin/Debug/net9.0/TicketPriceCalculator.pdb
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TicketPriceCalculator/obj/Debug/net9.0/TicketPriceCalculator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TicketPriceCalculator/obj/Debug/net9.0/TicketPriceCalculator.AssemblyInfoInputs.cache
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TicketPriceCalculator/obj/Debug/net9.0/TicketPriceCalculator.AssemblyInfo.cs
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TicketPriceCalculator/obj/Debug/net9.0/TicketPriceCalculator.csproj.CoreCompileInputs.cache
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TicketPriceCalculator/obj/Debug/net9.0/TicketPriceCalculator.sourcelink.json
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TicketPriceCalculator/obj/Debug/net9.0/TicketPriceCalculator.dll
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TicketPriceCalculator/obj/Debug/net9.0/refint/TicketPriceCalculator.dll
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TicketPriceCalculator/obj/Debug/net9.0/TicketPriceCalculator.pdb
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TicketPriceCalculator/obj/Debug/net9.0/TicketPriceCalculator.genruntimeconfig.cache
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TicketPriceCalculator/obj/Debug/net9.0/ref/TicketPriceCalculator.dll

@@ -1,0 +1,15 @@
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TriangleTypeIdentifier/bin/Debug/net9.0/TriangleTypeIdentifier
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TriangleTypeIdentifier/bin/Debug/net9.0/TriangleTypeIdentifier.deps.json
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TriangleTypeIdentifier/bin/Debug/net9.0/TriangleTypeIdentifier.runtimeconfig.json
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TriangleTypeIdentifier/bin/Debug/net9.0/TriangleTypeIdentifier.dll
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TriangleTypeIdentifier/bin/Debug/net9.0/TriangleTypeIdentifier.pdb
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TriangleTypeIdentifier/obj/Debug/net9.0/TriangleTypeIdentifier.GeneratedMSBuildEditorConfig.editorconfig
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TriangleTypeIdentifier/obj/Debug/net9.0/TriangleTypeIdentifier.AssemblyInfoInputs.cache
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TriangleTypeIdentifier/obj/Debug/net9.0/TriangleTypeIdentifier.AssemblyInfo.cs
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TriangleTypeIdentifier/obj/Debug/net9.0/TriangleTypeIdentifier.csproj.CoreCompileInputs.cache
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TriangleTypeIdentifier/obj/Debug/net9.0/TriangleTypeIdentifier.sourcelink.json
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TriangleTypeIdentifier/obj/Debug/net9.0/TriangleTypeIdentifier.dll
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TriangleTypeIdentifier/obj/Debug/net9.0/refint/TriangleTypeIdentifier.dll
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TriangleTypeIdentifier/obj/Debug/net9.0/TriangleTypeIdentifier.pdb
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TriangleTypeIdentifier/obj/Debug/net9.0/TriangleTypeIdentifier.genruntimeconfig.cache
+/Users/enochasare/Desktop/C# console application/dcit318-assignment1-11011536/TriangleTypeIdentifier/obj/Debug/net9.0/ref/TriangleTypeIdentifier.dll
